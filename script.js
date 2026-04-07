@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
     sizing: {
       title: "Dimensional Sizing & Calibration",
       desc: "Vacuum sizing tanks ensure precise outer diameter while internal pressure maintains perfect roundness and wall thickness uniformity.",
-      img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=800",
+      img: "https://images.unsplash.com/photo-1606340671662-27ee685dd111?auto=format&fit=crop&q=80&w=800",
     },
     quality: {
       title: "Multi-Stage Quality Control",
@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
     cutting: {
       title: "Precision Planetary Cutting",
       desc: "Dust-free planetary saws cut pipes to exact lengths with clean, chamfered edges ready for jointing.",
-      img: "https://images.unsplash.com/photo-1581094281212-d5628bc707c0?auto=format&fit=crop&q=80&w=800",
+      img: "https://images.unsplash.com/photo-1598302936625-6075fbd98dd7?auto=format&fit=crop&q=80&w=800",
     },
     packaging: {
       title: "Automated Coiling & Packaging",
